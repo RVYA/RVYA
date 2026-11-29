@@ -1,5 +1,5 @@
 {
-  "hash": "ffaa97520de37c938ca6a07a27927a311289d9b8f70085df84d6822caf596c90",
+  "hash": "7a5d6d192e9bc2c6baeaed6aa0b2f62edb64ddb4b214427d523359163eb5ee8c",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -212,7 +212,7 @@
       {
         "index": 27,
         "shape": "Bread",
-        "currentHp": 2.0999999999999996,
+        "currentHp": 0.09999999999999964,
         "maxHp": 6
       },
       {
