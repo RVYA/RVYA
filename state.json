@@ -1,5 +1,5 @@
 {
-  "hash": "006596fe3f5f95a689446725571d9db72f34dae4e19b3034ba392a78a3e8ea17",
+  "hash": "1a9e34c7685171d8e447f8947947241114dd0ec9d8c562b741ee9244cc2e46e5",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -8,8 +8,8 @@
     },
     "progress": {
       "chunkIndex": 3,
-      "tileIndex": 30,
-      "totalTilesBroken": 414
+      "tileIndex": 31,
+      "totalTilesBroken": 415
     },
     "activity": {
       "currentStreak": 1,
@@ -231,14 +231,14 @@
         "index": 30,
         "shape": "Donut",
         "variant": "Moss",
-        "currentHp": 0.09999999999999964,
+        "currentHp": 0,
         "maxHp": 6
       },
       {
         "index": 31,
         "shape": "Bread",
         "variant": "Terracotta",
-        "currentHp": 7,
+        "currentHp": 5.1,
         "maxHp": 7
       },
       {
