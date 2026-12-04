@@ -1,5 +1,5 @@
 {
-  "hash": "1a9e34c7685171d8e447f8947947241114dd0ec9d8c562b741ee9244cc2e46e5",
+  "hash": "b68e6fde8fba7c6f3bd7206ab99607f4c382c97dbb27d870ed450bad67d82afd",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -238,7 +238,7 @@
         "index": 31,
         "shape": "Bread",
         "variant": "Terracotta",
-        "currentHp": 5.1,
+        "currentHp": 3.0999999999999996,
         "maxHp": 7
       },
       {
