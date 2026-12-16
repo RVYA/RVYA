@@ -1,5 +1,5 @@
 {
-  "hash": "bad79fa0418929bc608180bb969ceb7ef71f6d71daf3d992c2876e055edc4d03",
+  "hash": "cbf55269d08ec583d53a3e2e0d6838efb56b9c3dab504d4dfeeaf1c8f02fed00",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -302,7 +302,7 @@
       {
         "index": 41,
         "shape": "Tulip",
-        "currentHp": 4.1,
+        "currentHp": 2.0999999999999996,
         "maxHp": 6
       },
       {
