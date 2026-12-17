@@ -1,5 +1,5 @@
 {
-  "hash": "3ec7924b64ec7edef62b52599cb7a4e55fa42358741048cc236fed4406fbe671",
+  "hash": "9f9550c20ff2fafe6814870277f17f568632555ef77be481e87bd45d5b239e3f",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -308,7 +308,7 @@
       {
         "index": 42,
         "shape": "Water",
-        "currentHp": 5.1,
+        "currentHp": 3.0999999999999996,
         "maxHp": 7
       },
       {
