@@ -1,5 +1,5 @@
 {
-  "hash": "633779df511febd87bf826e23125e0569527e2c3e595085702282063f88b1c1c",
+  "hash": "a0abc55383536f0e2a0823cca5db35720b203e923758014b3b54ad6e6582bd15",
   "player": {
     "identity": {
       "username": "RVYA",
@@ -315,7 +315,7 @@
         "index": 43,
         "shape": "Blob",
         "effect": "Barbed",
-        "currentHp": 6.1,
+        "currentHp": 4.1,
         "maxHp": 7
       },
       {
